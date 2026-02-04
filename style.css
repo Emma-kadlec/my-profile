@@ -1,0 +1,92 @@
+/* Write some CSS below */
+body{
+	background-color: #FBEFEF;
+	font-family: timesnewroman;
+	font-size: 18px;
+	line-height: 1.75 ;
+
+h1{
+	color: #4C585B;
+	font-size: 40px;
+	text-align: center;
+	box-shadow: 0 2px 7px #4C585B;
+	border-radius: 6px;
+
+}
+h2{
+	color: #222831;
+	font-size: 26px;
+
+}
+h4{
+	font-weight: normal;
+	font-size: 21px;
+	color: #44444E;
+
+}
+.network-logo {
+	font-size: 60px;
+	color: #1A3263;
+
+}
+ul{
+	line-height: 1.8;
+	padding-right: 20px;
+
+}
+
+a :hover{
+	color: #262626;
+	padding-right: 60px;
+
+ }
+
+.pictures{
+	text-align: center;
+	padding-top: 5px;
+	padding-bottom: 8px;
+}
+
+.education{
+	margin: 13px;
+	line-height: 1.2;
+	padding-bottom: 3px;
+}
+
+.professional{
+	margin: 13px;
+}
+
+.skills{
+	margin: 13px;
+	padding-top: 1px;
+}
+
+.media{
+	margin: 13px;
+}
+
+.Title{
+	padding-left: 28px;
+	font-weight: normal;
+	font-size: 21px;
+	color: #44444E;
+}
+
+.container{
+	width: 600px;
+}
+
+@media (max-width: 700px ) {
+	.container{
+		width: 600px;
+	}
+}
+
+
+@media (max-width: 500px) {
+	.container{
+		width: 4OOpx;
+	}
+}
+
